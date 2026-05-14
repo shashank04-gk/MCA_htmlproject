@@ -1,0 +1,24 @@
+H1{
+    color: rgb(22, 19, 209);
+}nav{
+    
+}
+nav a{
+    margin: 20px
+    ;
+    color: rgb(234, 14, 146);
+    text-decoration: none;
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.container{
+    color: rgb(32, 117, 215);
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(240, 242, 237);
+}
+.container div{
+color: black;}
+.div1{
+    background-color:rgb(211, 47, 47)
+}

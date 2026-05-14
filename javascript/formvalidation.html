@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MY FORM</title>
+    <style> 
+    h1{text-align: center;}
+        .form-box {
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+            flex-direction: column;
+            display: flex;
+            justify-content: center;
+            margin: auto ;
+            width: 300px;
+            border: 5px solid black;
+        }
+    </style>
+        
+            <h1>REGISTRATION FORM </h1>
+            
+        </head>
+    <BODY>
+        <form  class="form-box" onsubmit="VALIDATE()">
+       <lable>Name</lable>
+       <input type="text"><br>
+       <lable>email</lable> <br>
+       <input type="email">
+         <lable>password</lable>    
+         <input type="password"><BR></BR>
+         <input type="submit" value="SUBMIT">
+         </form>
+         <SCRIPT>
+            FUNCTION VALIDATE(){
+                LET NAME= Document.GETELEMENT BY ID("NAME").VALUE;
+                LET EMAIL= Document.GETELEMENT BY ID("EMAIL").VALUE;
+                LET PASSWORD= Document.GETELEMENT BY ID("PASSWORD").VALUE;
+                let pattern = /^(?=.[A-Z])(?=.[a-z])(?=.[@#$%&!])(?=.\d).{8,}$/ 
+                IF(NAME=="" || EMAIL=="" || PASSWORD==""){
+                    ALERT("ALL FIELDS ARE REQUIRED");
+                    RETURN FALSE;
+                if (!pattern.test(PASSWORD))
+                }
+                ELSE{
+                    ALERT("FORM SUBMITTED SUCCESSFULLY");
+                    RETURN TRUE;
+                }
+            }
+         </SCRIPT>
+    </BODY>
+
+</html>

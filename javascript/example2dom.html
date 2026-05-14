@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button id ="btn">TAP ME</button>
+        <script>
+            let element = document.getElementById("btn");
+            element.onclick = function(){
+                alert("PRESSEDD");
+            }
+            element.onmouseover = function() {
+                element.style.backgroundColor = "YELLOW";
+            }
+            
+            
+            //3 EVENT
+            element.onmouseleave = function() {
+                element.style.backgroundColor = "WHITE";
+            }
+        </script>
+    </body>
+</html>
