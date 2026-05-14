@@ -1,19 +1,19 @@
 header{
-    background-color: rgb(152, 184, 243);
+    background-color: rgb(117, 173, 230);
     color: white;
     text-align: center;
     padding:20px;
-    text-shadow: 2px 2px 1px rgb(0, 0, 0);
+    text-shadow: 2px 2px 1px rgb(189, 38, 38);
 }
 nav{
-    background-color: rgb(108, 107, 107);
+    background-color: rgb(117, 119, 122);
     text-align: center;
     padding: 10px;
 }
 
 nav a {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    color: white;
+    color: rgb(215, 58, 58);
     margin: 10px;
     text-decoration: none;
     font-weight: bold;
@@ -27,7 +27,7 @@ nav a:hover{
 body{
     font-family: Arial, Helvetica, sans-serif;
     margin: 5px;
-    background-color: rgb(232, 232, 232);
+    background-color: rgb(236, 241, 241);
 }
 
 section{
